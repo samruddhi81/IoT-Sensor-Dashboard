@@ -1,10 +1,10 @@
-# IoT Sensor Monitoring Dashboard
+# 🔌IoT Sensor Monitoring Dashboard
 
 A locally hosted IoT Sensor Monitoring Dashboard built using **Python, Flask, SQLite, HTML, CSS, and JavaScript**.
 
 The dashboard displays temperature and humidity readings, monitors sensor status, identifies abnormal environmental conditions, and stores historical sensor readings in a SQLite database.
 
-## Project Overview
+##🧩 Project Overview
 
 This project demonstrates how sensor data can be received, stored, processed, and displayed through a web-based dashboard.
 
@@ -137,7 +137,7 @@ Open the dashboard in your browser:
 http://127.0.0.1:5000
 ```
 
-## Testing Sensor Data
+##🧪 Testing Sensor Data
 
 The project includes `test_sensor.py` to simulate sensor readings without requiring a physical ESP32 or DHT22 sensor.
 
