@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IoT Sensor Monitoring Dashboard</title>
+        <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+    </head>
+    <body>
+        <header>
+            <h1>IoT Sensor Monitoring Dashboard</h1>
+        </header>
+        <nav>
+            <a href="#temp">Temperature</a>
+            <a href="#humid">Humidity</a>
+            <a href="#status">Sensor Status</a>
+            <a href="#sen_read">Recent Sensor Readings</a>
+        </nav>
+        <main>
+            <div class="sensor-container">
+                <section class="sensor-card" id="temp">
+                    <h2>Temperature</h2>
+                    <p id="temp-value">25.5 °C</p>
+                    <p id="temperature-alert" class="normal">Temperature Status --</p>
+                </section>
+                <section class="sensor-card" id="humid">
+                    <h2>Humidity</h2>
+                    <p id="humidity-value">50%</p>
+                    <p id="humidity-alert">Humidity Normal</p>
+                </section>
+                <section class="sensor-card" id="status">
+                    <h2>Sensor Status</h2>
+                    <p id="sensor-status" class="online">Online</p>
+                </section>
+            </div>
+            <p id="last-updated">Last Updated: --</p>
+
+            <section id="sen_read">
+                <div class="table-container">
+                    <table>
+                        <caption>Recent Sensor Readings</caption>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Temperature</th>
+                                <th>Humidity</th>
+                                <th>Timestamp</th>
+                            </tr>
+                        </thead>
+                        <tbody id="readings-table">
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer>
+                <b>Thank you for visiting my website!</b>
+                <p>&copy; 2026 My Website</p>
+            </footer>
+        </main>
+        <script src="{{url_for('static',filename='script.js')}}"></script>
+    </body>
+</html>
