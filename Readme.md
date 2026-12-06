@@ -220,9 +220,4 @@ http://COMPUTER_LOCAL_IP:5000/sensor
 - JSON data handling
 - IoT system architecture
 - Sensor data monitoring and alert handling
-
-## Author
-
-**Samruddhi**
-
-GitHub: https://github.com/samruddhi81
+---
