@@ -70,7 +70,7 @@ IoT-Sensor-Dashboard/
 └── static/
     ├── style.css
     └── script.js
-
+```
 ```text
 
 ## System Architecture
