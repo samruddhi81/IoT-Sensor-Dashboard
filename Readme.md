@@ -72,7 +72,6 @@ IoT-Sensor-Dashboard/
     └── script.js
 ```
 ```text
-
 ## System Architecture
 
 ESP32 + DHT22 Sensor
@@ -197,7 +196,7 @@ http://COMPUTER_LOCAL_IP:5000/sensor
 
 **Note:** The dashboard and its local test script have been tested locally. The direct ESP32-to-local-Flask connection procedure is documented as the intended integration method, but end-to-end ESP32 connectivity has not yet been verified.
 
-**Hardware Implementation:**  
+## Hardware Implementation:
 For the ESP32 hardware and sensor-side implementation related to this project, please refer to my [ESP32-Embedded-Systems Repository](https://github.com/samruddhi81/ESP32-Embedded-Systems).
 
 ## API Endpoints
