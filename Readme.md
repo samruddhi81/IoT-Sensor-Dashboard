@@ -23,6 +23,20 @@ The Flask backend provides API endpoints for receiving and retrieving sensor rea
 - Responsive dashboard layout for desktop and mobile screens
 - Local sensor-data testing using Python
 
+## Dashboard Screenshots
+
+### 1. Dashboard Overview
+
+Displays current temperature, humidity, sensor status, and last updated time.
+
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 2. Recent Sensor Readings
+
+Displays the recorded sensor readings along with their timestamps.
+
+![Recent Sensor Readings](screenshots/sensor-readings.png)
+
 ## Technologies Used
 
 | Technology | Purpose |
