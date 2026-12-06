@@ -55,11 +55,14 @@ Displays the recorded sensor readings along with their timestamps.
 IoT-Sensor-Dashboard/
 │
 ├── app.py
-├── database.py
 ├── test_sensor.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
+│
+├── screenshots/
+│   ├── dashboard-overview.png
+│   └── sensor-readings.png
 │
 ├── templates/
 │   └── index.html
@@ -67,11 +70,11 @@ IoT-Sensor-Dashboard/
 └── static/
     ├── style.css
     └── script.js
-```
+
+```text
 
 ## System Architecture
 
-```text
 ESP32 + DHT22 Sensor
         |
         | Wi-Fi
