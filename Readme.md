@@ -95,17 +95,13 @@ These are demonstration thresholds and can be adjusted according to the applicat
 
 ## Local Setup and Installation
 
-### 1. Clone the repository
+### 1. Download the project
 
-```bash
-git clone https://github.com/samruddhi81/IoT-Sensor-Dashboard.git
-```
+Download the repository as a ZIP file from GitHub and extract it on your computer.
 
 ### 2. Open the project folder
 
-```bash
-cd IoT-Sensor-Dashboard
-```
+Open the extracted `IoT-Sensor-Dashboard` folder in VS Code.
 
 ### 3. Create a virtual environment
 
@@ -131,7 +127,9 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open the dashboard in your browser:
+### 6. Open the dashboard
+
+Visit:
 
 ```text
 http://127.0.0.1:5000
